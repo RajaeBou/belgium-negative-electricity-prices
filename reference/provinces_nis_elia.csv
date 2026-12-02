@@ -1,0 +1,12 @@
+code_nis,libelle_fr,region_elia
+10000,Province d'Anvers,Antwerp
+20001,Province du Brabant flamand,Flemish-Brabant
+20002,Province du Brabant wallon,Walloon-Brabant
+30000,Province de Flandre occidentale,West-Flanders
+40000,Province de Flandre orientale,East-Flanders
+50000,Province de Hainaut,Hainaut
+60000,Province de Liège,Liège
+70000,Province de Limbourg,Limburg
+80000,Province de Luxembourg,Luxembourg
+90000,Province de Namur,Namur
+4000,Région de Bruxelles-Capitale,Brussels
