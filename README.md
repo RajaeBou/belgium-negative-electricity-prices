@@ -28,6 +28,6 @@ Les données ne sont pas publiées dans ce dépôt : le script les retélécharg
 ## Avancement
 
 - [x] Extraction des 7 sources, conversion en CSV, contrôles
-- [ ] Staging SQL Server
-- [ ] Transformations SSIS et entrepôt de données
-- [ ] Rapport Power BI
+- [x] Staging SQL Server
+- [x] Transformations SSIS et entrepôt de données
+- [x] Rapport Power BI
